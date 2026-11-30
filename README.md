@@ -7,22 +7,10 @@
 
 `◈───────────────────────────────────────────────────────◈`
 
-</div>
-
 ### ✦ *Shall we indeed accept good from God, and shall we not accept trouble?* 
-> Information Technology undergraduate at **New Era University** focused on software development, relational and NoSQL database systems, and cloud infrastructure. Building practical desktop and web applications with Python, Java, and JavaScript.
+Information Technology undergraduate at **New Era University**
 
----
-
-### ✦ Tech Stack
-
-| Category | Equipped |
-| :--- | :--- |
-| **Languages & Frameworks** | `Python` · `Java` · `JavaScript` · `React.js` · `HTML` |
-| **Databases** | `IBM Db2 Cloud` · `SQL / Relational Databases` · `NoSQL` |
-| **Tools & Platforms** | `Pentaho` · `Jaspersoft Studio` · `Lucidchart` · `Eclipse` · `Git` |
-
----
+</div>
 
 ### ✦ Certifications
 
