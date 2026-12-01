@@ -8,7 +8,6 @@
 `◈───────────────────────────────────────────────────────◈`
 
 ### ✦ *Shall we indeed accept good from God, and shall we not accept trouble?* 
-Information Technology undergraduate at **New Era University**
 
 </div>
 
