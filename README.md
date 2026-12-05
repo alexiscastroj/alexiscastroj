@@ -6,7 +6,7 @@
 
 `◈───────────────────────────────────────────────────────◈`
 
-### ✦ *Shall we indeed accept good from God, and shall we not accept trouble?* 
+### ✦ *Gam et-hatov nekabel me'et ha'Elohim, v'et-hara lo nekabel?)* 
 
 </div>
 
